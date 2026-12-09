@@ -3,7 +3,7 @@
     Fetches all modules from Refugium/ folder, stores in _G._HarborModules, then runs main
 ]]
 
-local GITHUB_USER = "alta29169-dot"
+local GITHUB_USER = "mochimalice"
 local GITHUB_REPO = "Cerberus"
 local GITHUB_BRANCH = "main"
 local MODULES_PATH = "Refugium"
