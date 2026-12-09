@@ -6,7 +6,7 @@
 local Players = game:GetService("Players")
 local LocalPlayer = Players.LocalPlayer
 
-local GITHUB_USER = "alta29169-dot"
+local GITHUB_USER = "mochimalice"
 local GITHUB_REPO = "Cerberus"
 local GITHUB_BRANCH = "main"
 
